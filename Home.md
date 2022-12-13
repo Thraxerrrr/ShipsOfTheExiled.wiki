@@ -1,4 +1,4 @@
-# Ships of the Exiled
+## Ships of the Exiled
 
-[Ideas](ideas)
-[Recipes](Recipes)
+* [Ideas](Ideas)
+* [Recipes](Recipes)
